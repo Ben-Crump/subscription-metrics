@@ -1,0 +1,14 @@
+C:\Users\Admin\SubscriptionMetrics\SubscriptionMetrics.App\obj\Debug\net9.0\SubscriptionMetrics.App.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Admin\SubscriptionMetrics\SubscriptionMetrics.App\obj\Debug\net9.0\SubscriptionMetrics.App.AssemblyInfoInputs.cache
+C:\Users\Admin\SubscriptionMetrics\SubscriptionMetrics.App\obj\Debug\net9.0\SubscriptionMetrics.App.AssemblyInfo.cs
+C:\Users\Admin\SubscriptionMetrics\SubscriptionMetrics.App\obj\Debug\net9.0\SubscriptionMetrics.App.csproj.CoreCompileInputs.cache
+C:\Users\Admin\SubscriptionMetrics\SubscriptionMetrics.App\bin\Debug\net9.0\SubscriptionMetrics.App.exe
+C:\Users\Admin\SubscriptionMetrics\SubscriptionMetrics.App\bin\Debug\net9.0\SubscriptionMetrics.App.deps.json
+C:\Users\Admin\SubscriptionMetrics\SubscriptionMetrics.App\bin\Debug\net9.0\SubscriptionMetrics.App.runtimeconfig.json
+C:\Users\Admin\SubscriptionMetrics\SubscriptionMetrics.App\bin\Debug\net9.0\SubscriptionMetrics.App.dll
+C:\Users\Admin\SubscriptionMetrics\SubscriptionMetrics.App\bin\Debug\net9.0\SubscriptionMetrics.App.pdb
+C:\Users\Admin\SubscriptionMetrics\SubscriptionMetrics.App\obj\Debug\net9.0\SubscriptionMetrics.App.dll
+C:\Users\Admin\SubscriptionMetrics\SubscriptionMetrics.App\obj\Debug\net9.0\refint\SubscriptionMetrics.App.dll
+C:\Users\Admin\SubscriptionMetrics\SubscriptionMetrics.App\obj\Debug\net9.0\SubscriptionMetrics.App.pdb
+C:\Users\Admin\SubscriptionMetrics\SubscriptionMetrics.App\obj\Debug\net9.0\SubscriptionMetrics.App.genruntimeconfig.cache
+C:\Users\Admin\SubscriptionMetrics\SubscriptionMetrics.App\obj\Debug\net9.0\ref\SubscriptionMetrics.App.dll
